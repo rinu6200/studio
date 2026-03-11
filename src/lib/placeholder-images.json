@@ -2,69 +2,63 @@
   "placeholderImages": [
     {
       "id": "munnar",
-      "description": "Tea plantations in Munnar",
-      "imageUrl": "https://picsum.photos/seed/munnar/800/600",
-      "imageHint": "Munnar tea"
+      "description": "Lush green tea estates in Munnar",
+      "imageUrl": "https://picsum.photos/seed/kerala-munnar/800/600",
+      "imageHint": "munnar tea"
     },
     {
       "id": "alleppey",
-      "description": "Traditional houseboat in Alleppey",
-      "imageUrl": "https://picsum.photos/seed/alleppey/800/600",
-      "imageHint": "Alleppey houseboat"
-    },
-    {
-      "id": "kumarakom",
-      "description": "Backwaters of Kumarakom",
-      "imageUrl": "https://picsum.photos/seed/kumarakom/800/600",
-      "imageHint": "Kumarakom backwaters"
+      "description": "Vibrant backwaters of Alleppey",
+      "imageUrl": "https://picsum.photos/seed/kerala-alleppey/800/600",
+      "imageHint": "alleppey houseboat"
     },
     {
       "id": "thekkady",
-      "description": "Wildlife in Periyar, Thekkady",
-      "imageUrl": "https://picsum.photos/seed/thekkady/800/600",
-      "imageHint": "Thekkady wildlife"
+      "description": "Eco-wildlife sanctuary in Thekkady",
+      "imageUrl": "https://picsum.photos/seed/kerala-thekkady/800/600",
+      "imageHint": "periyar wildlife"
     },
     {
       "id": "kovalam",
-      "description": "Beaches of Kovalam",
-      "imageUrl": "https://picsum.photos/seed/kovalam/800/600",
-      "imageHint": "Kovalam beach"
+      "description": "Pristine eco-friendly beaches of Kovalam",
+      "imageUrl": "https://picsum.photos/seed/kerala-kovalam/800/600",
+      "imageHint": "kovalam beach"
     },
     {
       "id": "wayanad",
-      "description": "Misty forests of Wayanad",
-      "imageUrl": "https://picsum.photos/seed/wayanad/800/600",
-      "imageHint": "Wayanad forest"
+      "description": "Mist-covered rainforests of Wayanad",
+      "imageUrl": "https://picsum.photos/seed/kerala-wayanad/800/600",
+      "imageHint": "wayanad forest"
     },
     {
       "id": "kochi",
-      "description": "Chinese fishing nets in Kochi",
-      "imageUrl": "https://picsum.photos/seed/kochi/800/600",
-      "imageHint": "Kochi fishing"
-    },
-    {
-      "id": "varkala",
-      "description": "Cliffs and beach of Varkala",
-      "imageUrl": "https://picsum.photos/seed/varkala/800/600",
-      "imageHint": "Varkala cliff"
+      "description": "Historical and cultural hub of Kochi",
+      "imageUrl": "https://picsum.photos/seed/kerala-kochi/800/600",
+      "imageHint": "kochi fishing"
     },
     {
       "id": "hero-kerala",
-      "description": "Stunning Kerala landscape overview",
-      "imageUrl": "https://picsum.photos/seed/keralahero/1920/1080",
-      "imageHint": "Kerala landscape"
+      "description": "Stunning aerial view of Kerala backwaters",
+      "imageUrl": "https://picsum.photos/seed/kerala-hero-vibrant/1920/1080",
+      "imageHint": "kerala nature"
     },
     {
       "id": "culture-kathakali",
-      "description": "Kathakali dance performance",
-      "imageUrl": "https://picsum.photos/seed/kathakali/800/600",
-      "imageHint": "Kathakali dance"
+      "description": "Authentic Kathakali performance",
+      "imageUrl": "https://picsum.photos/seed/kerala-kathakali/800/600",
+      "imageHint": "kathakali dance"
     },
     {
       "id": "ayurveda",
-      "description": "Ayurveda wellness treatment",
-      "imageUrl": "https://picsum.photos/seed/ayurveda/800/600",
-      "imageHint": "Ayurveda spa"
+      "description": "Traditional Ayurvedic wellness retreat",
+      "imageUrl": "https://picsum.photos/seed/kerala-ayurveda/800/600",
+      "imageHint": "ayurveda spa"
+    },
+    {
+      "id": "eco-tourism",
+      "description": "Sustainable village tourism in Kerala",
+      "imageUrl": "https://picsum.photos/seed/kerala-eco/800/600",
+      "imageHint": "sustainable travel"
     }
   ]
 }
