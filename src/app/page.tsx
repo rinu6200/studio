@@ -3,11 +3,11 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { CheckCircle2, ShieldCheck, Users, Clock, ArrowRight, Star, Globe, Leaf } from "lucide-react";
+import { CheckCircle2, ShieldCheck, Users, Clock, ArrowRight, Star, Globe, Leaf, Plane } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(img => img.id === "hero-kerala")?.imageUrl || "";
+  const heroImage = PlaceHolderImages.find(img => img.id === "hero-kerala");
   
   const stats = [
     { label: "Direct Pricing", value: "100%", icon: <ShieldCheck className="h-6 w-6 text-primary" /> },
@@ -21,31 +21,31 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[90vh] w-full flex items-center overflow-hidden">
         <Image
-          src={heroImage}
-          alt="Vibrant Kerala Landscapes"
+          src={heroImage?.imageUrl || ""}
+          alt={heroImage?.description || "Vibrant Kerala Landscapes"}
           fill
           className="object-cover scale-105 animate-in zoom-in duration-1000"
           priority
-          data-ai-hint="kerala nature"
+          data-ai-hint={heroImage?.imageHint}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent" />
         <div className="container relative z-10 mx-auto px-4 sm:px-6">
           <div className="max-w-4xl space-y-8">
             <Badge className="bg-accent text-white border-none px-6 py-2 text-xs font-black uppercase tracking-[0.3em] shadow-xl">
-              Destination Management Expert
+              Kerala DMC Specialist
             </Badge>
             <h1 className="text-5xl md:text-8xl font-black text-white leading-[0.9] tracking-tighter">
-              Discover <span className="text-accent underline decoration-accent/30 decoration-8">God's Own</span> Country Authentically
+              Authentic <span className="text-accent underline decoration-accent/30 decoration-8">Kerala</span> B2B Solutions
             </h1>
             <p className="text-xl md:text-2xl text-white/90 font-bold max-w-2xl leading-snug">
-              Tourist DMC provides high-vibrancy, eco-conscious travel solutions for global B2B partners. Wholesale rates, unbranded operations, and unmatched local expertise.
+              Tourist DMC provides high-vibrancy, eco-conscious travel management for global partners. Direct rates and unmatched local expertise.
             </p>
             <div className="flex flex-col sm:flex-row gap-6 pt-6">
               <Button asChild size="lg" className="rounded-full px-12 h-16 text-xl font-black bg-accent hover:bg-accent/90 shadow-2xl hover:shadow-accent/40 transition-all">
                 <Link href="/partnership">Partner With Us</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="rounded-full px-12 h-16 text-xl font-black bg-white/10 text-white border-white/40 backdrop-blur-md hover:bg-white/20 transition-all">
-                <Link href="/services">B2B Rate Card</Link>
+                <Link href="/services">Request B2B Rates</Link>
               </Button>
             </div>
           </div>
@@ -79,15 +79,15 @@ export default function Home() {
                   <Leaf className="h-5 w-5" />
                   Sustainable & Authentic
                 </div>
-                <h2 className="text-4xl md:text-6xl font-black text-primary tracking-tighter leading-[1.1]">The Green Heart of Kerala Operations</h2>
+                <h2 className="text-4xl md:text-6xl font-black text-primary tracking-tighter leading-[1.1]">The Green Heart of Kerala</h2>
                 <p className="text-xl text-muted-foreground font-medium leading-relaxed">
-                  We don't just book tours; we curate life-cycles. From the misty Western Ghats to the emerald backwaters, our "boots-on-the-ground" approach ensures every guest experiences the vibrant soul of Kerala with zero friction.
+                  We specialize in eco-conscious circuits. From the misty Western Ghats to the emerald backwaters, our "boots-on-the-ground" approach ensures every guest experiences the vibrant soul of Kerala.
                 </p>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
                 {[
                   "Self-Owned Eco Fleet",
-                  "24/7 Real-Time Support",
+                  "24/7 Ground Support",
                   "White-Label Execution",
                   "Zero Middleman Rates",
                   "Verified Local Experts",
@@ -113,11 +113,11 @@ export default function Home() {
                 alt="Lush Munnar Tea Estates"
                 fill
                 className="object-cover transition-transform duration-1000 group-hover:scale-110"
-                data-ai-hint="munnar tea"
+                data-ai-hint="munnar kerala"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-60" />
               <div className="absolute bottom-12 left-12 right-12 p-8 bg-white/95 backdrop-blur-xl rounded-[40px] border border-white/20 shadow-2xl">
-                <p className="text-primary font-black text-2xl italic leading-tight tracking-tight">
+                <p className="text-primary font-black text-2xl italic leading-tight tracking-tight text-center">
                   "Empowering travel businesses with the most authentic Kerala circuits since 1994."
                 </p>
               </div>
@@ -164,7 +164,7 @@ export default function Home() {
         <div className="container mx-auto px-4 sm:px-6">
           <div className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
             <div className="space-y-6 max-w-2xl text-center md:text-left">
-              <h2 className="text-4xl md:text-7xl font-black text-primary tracking-tighter">Kerala's Iconic Hubs</h2>
+              <h2 className="text-4xl md:text-7xl font-black text-primary tracking-tighter">Iconic Kerala Hubs</h2>
               <p className="text-xl text-muted-foreground font-medium leading-relaxed">Managed operations across every emerald corner of God's Own Country.</p>
             </div>
             <Button asChild size="lg" variant="outline" className="rounded-full px-10 h-16 text-lg font-black border-primary text-primary hover:bg-primary hover:text-white">
@@ -198,14 +198,14 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Section - Vibrant Blue & Green */}
+      {/* CTA Section */}
       <section className="py-32 bg-primary relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
            <Globe className="h-[800px] w-[800px] text-white -right-40 -bottom-40 absolute animate-spin-slow" />
         </div>
         <div className="container relative z-10 mx-auto px-4 sm:px-6 text-center space-y-12">
           <h2 className="text-5xl md:text-8xl font-black text-white max-w-5xl mx-auto tracking-tighter leading-none">
-            Scale Your <span className="text-accent italic">Kerala Portfolio</span> with Us
+            Scale Your <span className="text-accent italic">Kerala Portfolio</span>
           </h2>
           <p className="text-2xl text-white/80 max-w-3xl mx-auto font-bold">
             Join 500+ global travel partners and unlock middleman-free rates and 24/7 on-ground execution.

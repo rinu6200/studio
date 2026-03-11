@@ -2,63 +2,63 @@
   "placeholderImages": [
     {
       "id": "munnar",
-      "description": "Lush green tea estates in Munnar",
-      "imageUrl": "https://picsum.photos/seed/kerala-munnar/800/600",
-      "imageHint": "munnar tea"
+      "description": "Rolling tea plantations in the Munnar hills of Kerala",
+      "imageUrl": "https://picsum.photos/seed/kerala-munnar-tea/800/600",
+      "imageHint": "munnar kerala"
     },
     {
       "id": "alleppey",
-      "description": "Vibrant backwaters of Alleppey",
-      "imageUrl": "https://picsum.photos/seed/kerala-alleppey/800/600",
+      "description": "Traditional Kettuvallam houseboat on the Alleppey backwaters",
+      "imageUrl": "https://picsum.photos/seed/kerala-backwaters-houseboat/800/600",
       "imageHint": "alleppey houseboat"
     },
     {
       "id": "thekkady",
-      "description": "Eco-wildlife sanctuary in Thekkady",
-      "imageUrl": "https://picsum.photos/seed/kerala-thekkady/800/600",
-      "imageHint": "periyar wildlife"
+      "description": "Wild elephants in the Periyar National Park, Thekkady",
+      "imageUrl": "https://picsum.photos/seed/periyar-wildlife-kerala/800/600",
+      "imageHint": "thekkady kerala"
     },
     {
       "id": "kovalam",
-      "description": "Pristine eco-friendly beaches of Kovalam",
-      "imageUrl": "https://picsum.photos/seed/kerala-kovalam/800/600",
-      "imageHint": "kovalam beach"
+      "description": "Aerial view of the lighthouse beach in Kovalam, Kerala",
+      "imageUrl": "https://picsum.photos/seed/kovalam-beach-kerala/800/600",
+      "imageHint": "kovalam kerala"
     },
     {
       "id": "wayanad",
-      "description": "Mist-covered rainforests of Wayanad",
-      "imageUrl": "https://picsum.photos/seed/kerala-wayanad/800/600",
-      "imageHint": "wayanad forest"
+      "description": "Banasura Sagar Dam and lush greenery of Wayanad",
+      "imageUrl": "https://picsum.photos/seed/wayanad-forest-kerala/800/600",
+      "imageHint": "wayanad kerala"
     },
     {
       "id": "kochi",
-      "description": "Historical and cultural hub of Kochi",
-      "imageUrl": "https://picsum.photos/seed/kerala-kochi/800/600",
-      "imageHint": "kochi fishing"
+      "description": "Chinese Fishing Nets at sunset in Fort Kochi",
+      "imageUrl": "https://picsum.photos/seed/kochi-fishing-nets/800/600",
+      "imageHint": "kochi kerala"
     },
     {
       "id": "hero-kerala",
-      "description": "Stunning aerial view of Kerala backwaters",
-      "imageUrl": "https://picsum.photos/seed/kerala-hero-vibrant/1920/1080",
-      "imageHint": "kerala nature"
+      "description": "Serene backwater canal lined with palm trees in Kerala",
+      "imageUrl": "https://picsum.photos/seed/vibrant-kerala-landscape/1920/1080",
+      "imageHint": "kerala landscape"
     },
     {
       "id": "culture-kathakali",
-      "description": "Authentic Kathakali performance",
-      "imageUrl": "https://picsum.photos/seed/kerala-kathakali/800/600",
-      "imageHint": "kathakali dance"
+      "description": "Detailed makeup of a Kathakali performer in Kerala",
+      "imageUrl": "https://picsum.photos/seed/kathakali-dance-kerala/800/600",
+      "imageHint": "kathakali kerala"
     },
     {
       "id": "ayurveda",
-      "description": "Traditional Ayurvedic wellness retreat",
-      "imageUrl": "https://picsum.photos/seed/kerala-ayurveda/800/600",
-      "imageHint": "ayurveda spa"
+      "description": "Traditional Shirodhara Ayurvedic treatment in Kerala",
+      "imageUrl": "https://picsum.photos/seed/ayurveda-spa-kerala/800/600",
+      "imageHint": "ayurveda kerala"
     },
     {
       "id": "eco-tourism",
-      "description": "Sustainable village tourism in Kerala",
-      "imageUrl": "https://picsum.photos/seed/kerala-eco/800/600",
-      "imageHint": "sustainable travel"
+      "description": "Sustainable village life and paddy fields in Kerala",
+      "imageUrl": "https://picsum.photos/seed/kerala-village-eco/800/600",
+      "imageHint": "kerala eco"
     }
   ]
 }
