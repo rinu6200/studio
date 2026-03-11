@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "munnar",
+      "description": "Tea plantations in Munnar",
+      "imageUrl": "https://picsum.photos/seed/munnar/800/600",
+      "imageHint": "Munnar tea"
+    },
+    {
+      "id": "alleppey",
+      "description": "Traditional houseboat in Alleppey",
+      "imageUrl": "https://picsum.photos/seed/alleppey/800/600",
+      "imageHint": "Alleppey houseboat"
+    },
+    {
+      "id": "kumarakom",
+      "description": "Backwaters of Kumarakom",
+      "imageUrl": "https://picsum.photos/seed/kumarakom/800/600",
+      "imageHint": "Kumarakom backwaters"
+    },
+    {
+      "id": "thekkady",
+      "description": "Wildlife in Periyar, Thekkady",
+      "imageUrl": "https://picsum.photos/seed/thekkady/800/600",
+      "imageHint": "Thekkady wildlife"
+    },
+    {
+      "id": "kovalam",
+      "description": "Beaches of Kovalam",
+      "imageUrl": "https://picsum.photos/seed/kovalam/800/600",
+      "imageHint": "Kovalam beach"
+    },
+    {
+      "id": "wayanad",
+      "description": "Misty forests of Wayanad",
+      "imageUrl": "https://picsum.photos/seed/wayanad/800/600",
+      "imageHint": "Wayanad forest"
+    },
+    {
+      "id": "kochi",
+      "description": "Chinese fishing nets in Kochi",
+      "imageUrl": "https://picsum.photos/seed/kochi/800/600",
+      "imageHint": "Kochi fishing"
+    },
+    {
+      "id": "varkala",
+      "description": "Cliffs and beach of Varkala",
+      "imageUrl": "https://picsum.photos/seed/varkala/800/600",
+      "imageHint": "Varkala cliff"
+    },
+    {
+      "id": "hero-kerala",
+      "description": "Stunning Kerala landscape overview",
+      "imageUrl": "https://picsum.photos/seed/keralahero/1920/1080",
+      "imageHint": "Kerala landscape"
+    },
+    {
+      "id": "culture-kathakali",
+      "description": "Kathakali dance performance",
+      "imageUrl": "https://picsum.photos/seed/kathakali/800/600",
+      "imageHint": "Kathakali dance"
+    },
+    {
+      "id": "ayurveda",
+      "description": "Ayurveda wellness treatment",
+      "imageUrl": "https://picsum.photos/seed/ayurveda/800/600",
+      "imageHint": "Ayurveda spa"
+    }
+  ]
 }
